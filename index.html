@@ -102,6 +102,11 @@
     nav ul { display: none; }
     header.hero { padding: 56px 0 48px; }
   }
+
+  .lang-switch { display:flex; gap:2px; border:1px solid var(--border); border-radius:999px; padding:2px; margin-left:16px; }
+  .lang-switch button { border:0; background:transparent; padding:4px 10px; border-radius:999px; font-weight:600; font-size:0.85rem; color:var(--muted); cursor:pointer; }
+  .lang-switch button.active { background:var(--accent); color:#fff; }
+  nav .right { display:flex; align-items:center; }
 </style>
 </head>
 <body>
@@ -109,28 +114,34 @@
 <nav>
   <div class="wrap">
     <a class="brand" href="#">Hafssa Hamidi</a>
+    <div class="right">
     <ul>
-      <li><a href="#projets">Projets</a></li>
-      <li><a href="#experience">Expérience</a></li>
-      <li><a href="#formation">Formation</a></li>
-      <li><a href="#competences">Compétences</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#projets" data-i18n="nav.proj">Projets</a></li>
+      <li><a href="#experience" data-i18n="nav.exp">Expérience</a></li>
+      <li><a href="#formation" data-i18n="nav.edu">Formation</a></li>
+      <li><a href="#competences" data-i18n="nav.skills">Compétences</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
+    <div class="lang-switch" role="group" aria-label="Langue / Language">
+      <button type="button" data-lang="fr">FR</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    </div>
   </div>
 </nav>
 
 <header class="hero">
   <div class="wrap">
-    <span class="badge">Recherche un stage de 6 mois · à partir d'avril 2027</span>
+    <span class="badge" data-i18n="hero.badge">Recherche un stage de 6 mois · à partir d'avril 2027</span>
     <h1>Hafssa Hamidi</h1>
-    <p class="role">Data Analyst · Business Intelligence · Data Science</p>
-    <p class="lead">
+    <p class="role" data-i18n="hero.role">Data Analyst · Business Intelligence · Data Science</p>
+    <p class="lead" data-i18n="hero.lead">
       Ingénieure en informatique (ENSA Marrakech) et étudiante en Master 2 Business Intelligence à l'Université de Lorraine (Metz).
       Un an et demi d'expérience sur des données réelles d'entreprise (SQL Server) : nettoyage, fiabilisation, automatisation
       et tableaux de bord. Formée au machine learning : classification, clustering, ACP et deep learning.
     </p>
     <div class="btns">
-      <a class="btn primary" href="CV_Hafssa_Hamidi.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
+      <a class="btn primary" href="CV_Hafssa_Hamidi.pdf" target="_blank" rel="noopener" data-i18n="hero.cv">Télécharger mon CV</a>
       <a class="btn secondary" href="https://www.linkedin.com/in/hafssa-hamidi-0a7593204" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn secondary" href="https://github.com/hafssa-hamidi" target="_blank" rel="noopener">GitHub</a>
     </div>
@@ -139,30 +150,30 @@
 
 <section id="projets">
   <div class="wrap">
-    <h2>Projets</h2>
+    <h2 data-i18n="h.proj">Projets</h2>
     <div class="grid">
       <div class="card">
-        <h3>Analyse de sentiments de tweets</h3>
-        <div class="meta">2026 · Classification supervisée</div>
-        <p>Prétraitement et vectorisation du texte, entraînement et comparaison de plusieurs modèles de classification, puis sélection du plus performant selon les métriques d'évaluation.</p>
+        <h3 data-i18n="p1.t">Analyse de sentiments de tweets</h3>
+        <div class="meta" data-i18n="p1.meta">2026 · Classification supervisée</div>
+        <p data-i18n="p1.d">Prétraitement et vectorisation du texte, entraînement et comparaison de plusieurs modèles de classification, puis sélection du plus performant selon les métriques d'évaluation.</p>
         <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">NLP</span></div>
       </div>
       <div class="card">
-        <h3>Analyse de la délinquance en France</h3>
-        <div class="meta">2026 · ACP & clustering</div>
-        <p>Réduction de dimension par ACP puis clustering des statistiques de délinquance par département (2002–2010) pour identifier des profils territoriaux.</p>
+        <h3 data-i18n="p2.t">Analyse de la délinquance en France</h3>
+        <div class="meta" data-i18n="p2.meta">2026 · ACP & clustering</div>
+        <p data-i18n="p2.d">Réduction de dimension par ACP puis clustering des statistiques de délinquance par département (2002–2010) pour identifier des profils territoriaux.</p>
         <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">scikit-learn</span></div>
       </div>
       <div class="card">
-        <h3>Open Food Facts : fouille de données</h3>
-        <div class="meta">2026 · Segmentation & règles d'association</div>
-        <p>Segmentation non supervisée de 54 249 produits alimentaires français et extraction de règles d'association (Apriori).</p>
+        <h3 data-i18n="p3.t">Open Food Facts : fouille de données</h3>
+        <div class="meta" data-i18n="p3.meta">2026 · Segmentation & règles d'association</div>
+        <p data-i18n="p3.d">Segmentation non supervisée de 54 249 produits alimentaires français et extraction de règles d'association (Apriori).</p>
         <div class="tags"><span class="tag">R</span><span class="tag">DuckDB</span><span class="tag">ggplot2</span></div>
       </div>
       <div class="card">
-        <h3>Analyse télécom en temps réel</h3>
-        <div class="meta">Projet ENSA · Data engineering</div>
-        <p>Conception d'un pipeline de traitement en temps réel des données clients d'un opérateur télécom.</p>
+        <h3 data-i18n="p4.t">Analyse télécom en temps réel</h3>
+        <div class="meta" data-i18n="p4.meta">Projet ENSA · Data engineering</div>
+        <p data-i18n="p4.d">Conception d'un pipeline de traitement en temps réel des données clients d'un opérateur télécom.</p>
         <div class="tags"><span class="tag">Python</span><span class="tag">Kafka</span><span class="tag">PySpark</span><span class="tag">MySQL</span></div>
       </div>
     </div>
@@ -171,24 +182,24 @@
 
 <section id="experience" class="alt">
   <div class="wrap">
-    <h2>Expérience professionnelle</h2>
+    <h2 data-i18n="h.exp">Expérience professionnelle</h2>
     <div class="timeline">
       <div class="item">
-        <h3>Consultante SIRH · AGIRH</h3>
-        <div class="meta">Févr. 2025 – Août 2026 · Casablanca, Maroc</div>
+        <h3 data-i18n="e1.t">Consultante SIRH · AGIRH</h3>
+        <div class="meta" data-i18n="e1.meta">Févr. 2025 – Août 2026 · Casablanca, Maroc</div>
         <ul>
-          <li>Nettoyage, fiabilisation et migration des données salariés d'Excel vers SQL Server (~1 000 salariés pour le 1er client).</li>
-          <li>Procédures stockées et triggers SQL pour automatiser les traitements RH et paie.</li>
-          <li>Automatisation du reporting RH mensuel et conception de tableaux de bord d'aide à la décision.</li>
-          <li>Gestion de projets clients de bout en bout, du recueil des besoins à la formation des utilisateurs.</li>
+          <li data-i18n="e1.a">Nettoyage, fiabilisation et migration des données salariés d'Excel vers SQL Server (~1 000 salariés pour le 1er client).</li>
+          <li data-i18n="e1.b">Procédures stockées et triggers SQL pour automatiser les traitements RH et paie.</li>
+          <li data-i18n="e1.c">Automatisation du reporting RH mensuel et conception de tableaux de bord d'aide à la décision.</li>
+          <li data-i18n="e1.d">Gestion de projets clients de bout en bout, du recueil des besoins à la formation des utilisateurs.</li>
         </ul>
       </div>
       <div class="item">
-        <h3>Stage de fin d'études · KERTYS</h3>
-        <div class="meta">Févr. 2024 – Juil. 2024 · Casablanca, Maroc</div>
+        <h3 data-i18n="e2.t">Stage de fin d'études · KERTYS</h3>
+        <div class="meta" data-i18n="e2.meta">Févr. 2024 – Juil. 2024 · Casablanca, Maroc</div>
         <ul>
-          <li>Migration des données documentaires de M-Files vers une base SQL Server pour améliorer les performances.</li>
-          <li>Circuit de signature électronique intégrant M-Files et DocuSign via des API REST.</li>
+          <li data-i18n="e2.a">Migration des données documentaires de M-Files vers une base SQL Server pour améliorer les performances.</li>
+          <li data-i18n="e2.b">Circuit de signature électronique intégrant M-Files et DocuSign via des API REST.</li>
         </ul>
       </div>
     </div>
@@ -197,18 +208,18 @@
 
 <section id="formation">
   <div class="wrap">
-    <h2>Formation</h2>
+    <h2 data-i18n="h.edu">Formation</h2>
     <div class="timeline">
       <div class="item">
-        <h3>Master 2 Informatique · Business Intelligence (IDÉAL)</h3>
-        <div class="meta">Sept. 2026 – en cours · Université de Lorraine, Metz</div>
+        <h3 data-i18n="f1.t">Master 2 Informatique · Business Intelligence (IDÉAL)</h3>
+        <div class="meta" data-i18n="f1.meta">Sept. 2026 – en cours · Université de Lorraine, Metz</div>
         <ul>
-          <li>Apprentissage automatique (SVM, Naive Bayes), deep learning (CNN), ACP, clustering (DBSCAN), fouille de données avancée, optimisation.</li>
+          <li data-i18n="f1.a">Apprentissage automatique (SVM, Naive Bayes), deep learning (CNN), ACP, clustering (DBSCAN), fouille de données avancée, optimisation.</li>
         </ul>
       </div>
       <div class="item">
-        <h3>Diplôme d'ingénieur en informatique</h3>
-        <div class="meta">Sept. 2021 – Juil. 2024 · ENSA Marrakech, Maroc</div>
+        <h3 data-i18n="f2.t">Diplôme d'ingénieur en informatique</h3>
+        <div class="meta" data-i18n="f2.meta">Sept. 2021 – Juil. 2024 · ENSA Marrakech, Maroc</div>
       </div>
     </div>
   </div>
@@ -216,11 +227,11 @@
 
 <section id="competences" class="alt">
   <div class="wrap">
-    <h2>Compétences</h2>
+    <h2 data-i18n="h.skills">Compétences</h2>
     <div class="skills">
       <div class="card">
-        <h3>Données & BI</h3>
-        <div class="tags"><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">DuckDB</span><span class="tag">Excel</span><span class="tag">Power BI (notions)</span></div>
+        <h3 data-i18n="s1">Données & BI</h3>
+        <div class="tags"><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">DuckDB</span><span class="tag">Excel</span><span class="tag" data-i18n="s.pbi">Power BI (notions)</span></div>
       </div>
       <div class="card">
         <h3>Python & R</h3>
@@ -228,17 +239,17 @@
       </div>
       <div class="card">
         <h3>Machine Learning</h3>
-        <div class="tags"><span class="tag">SVM</span><span class="tag">Naive Bayes</span><span class="tag">DBSCAN</span><span class="tag">ACP</span><span class="tag">Apriori</span><span class="tag">CNN</span><span class="tag">Évaluation de modèles</span></div>
+        <div class="tags"><span class="tag">SVM</span><span class="tag">Naive Bayes</span><span class="tag">DBSCAN</span><span class="tag" data-i18n="s.pca">ACP</span><span class="tag">Apriori</span><span class="tag">CNN</span><span class="tag" data-i18n="s.eval">Évaluation de modèles</span></div>
       </div>
       <div class="card">
-        <h3>Big Data & outils</h3>
+        <h3 data-i18n="s4">Big Data & outils</h3>
         <div class="tags"><span class="tag">PySpark</span><span class="tag">Kafka</span><span class="tag">Git</span><span class="tag">API REST</span></div>
       </div>
     </div>
     <div class="langs">
-      <span><strong>Arabe</strong> · langue maternelle</span>
-      <span><strong>Français</strong> · courant (C1)</span>
-      <span><strong>Anglais</strong> · B2</span>
+      <span data-i18n="l1"><strong>Arabe</strong> · langue maternelle</span>
+      <span data-i18n="l2"><strong>Français</strong> · courant (C1)</span>
+      <span data-i18n="l3"><strong>Anglais</strong> · B2</span>
     </div>
   </div>
 </section>
@@ -246,16 +257,101 @@
 <section id="contact" class="contact">
   <div class="wrap">
     <h2 style="display:inline-block">Contact</h2>
-    <p>Je recherche un stage de 6 mois à partir d'avril 2027 en Data Analyst, BI ou Data Science, à Paris, Metz, Lyon, Toulouse ou Luxembourg. N'hésitez pas à me contacter.</p>
+    <p data-i18n="c.text">Je recherche un stage de 6 mois à partir d'avril 2027 en Data Analyst, BI ou Data Science, à Paris, Metz, Lyon, Toulouse ou Luxembourg. N'hésitez pas à me contacter.</p>
     <div class="btns">
-      <a class="btn primary" href="mailto:h.hafssa0509@gmail.com">M'écrire</a>
+      <a class="btn primary" href="mailto:h.hafssa0509@gmail.com" data-i18n="c.mail">M'écrire</a>
       <a class="btn secondary" href="https://www.linkedin.com/in/hafssa-hamidi-0a7593204" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn secondary" href="CV_Hafssa_Hamidi.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      <a class="btn secondary" href="CV_Hafssa_Hamidi.pdf" target="_blank" rel="noopener" data-i18n="c.cv">CV (PDF)</a>
     </div>
   </div>
 </section>
 
 <footer>© 2026 Hafssa Hamidi · Metz, France</footer>
 
+<script>
+(function () {
+  var EN = {
+  "nav.proj": "Projects",
+  "nav.exp": "Experience",
+  "nav.edu": "Education",
+  "nav.skills": "Skills",
+  "nav.contact": "Contact",
+  "hero.badge": "Looking for a 6-month internship · starting April 2027",
+  "hero.role": "Data Analyst · Business Intelligence · Data Science",
+  "hero.lead": "Computer engineer (ENSA Marrakech) and Master's student in Business Intelligence at the Université de Lorraine (Metz, France). A year and a half of experience with real company data (SQL Server): data cleaning, data quality, automation and dashboards. Trained in machine learning: classification, clustering, PCA and deep learning.",
+  "hero.cv": "Download my CV",
+  "h.proj": "Projects",
+  "p1.meta": "2026 · Supervised classification",
+  "p1.t": "Tweet sentiment analysis",
+  "p1.d": "Text preprocessing and vectorization, training and comparison of several classification models, then selection of the best one based on evaluation metrics.",
+  "p2.t": "Crime analysis in France",
+  "p2.meta": "2026 · PCA & clustering",
+  "p2.d": "Dimensionality reduction with PCA, then clustering of crime statistics by French département (2002–2010) to identify territorial profiles.",
+  "p3.t": "Open Food Facts: data mining",
+  "p3.meta": "2026 · Segmentation & association rules",
+  "p3.d": "Unsupervised segmentation of 54,249 French food products and association rule mining (Apriori).",
+  "p4.t": "Real-time telecom analytics",
+  "p4.meta": "ENSA project · Data engineering",
+  "p4.d": "Design of a real-time processing pipeline for a telecom operator's customer data.",
+  "h.exp": "Work experience",
+  "e1.t": "HRIS Consultant · AGIRH",
+  "e1.meta": "Feb 2025 – Aug 2026 · Casablanca, Morocco",
+  "e1.a": "Cleaned, validated and migrated employee data from Excel to SQL Server (~1,000 employees for the first client).",
+  "e1.b": "Built SQL stored procedures and triggers to automate HR and payroll processing.",
+  "e1.c": "Automated monthly HR reporting and designed decision-support dashboards.",
+  "e1.d": "Managed client projects end to end, from requirements gathering to user training.",
+  "e2.t": "Final-year internship · KERTYS",
+  "e2.meta": "Feb 2024 – Jul 2024 · Casablanca, Morocco",
+  "e2.a": "Migrated document data from M-Files to a SQL Server database to improve performance.",
+  "e2.b": "Built an e-signature workflow integrating M-Files and DocuSign through REST APIs.",
+  "h.edu": "Education",
+  "f1.t": "Master's in Computer Science · Business Intelligence (IDÉAL), 2nd year",
+  "f1.meta": "Sep 2026 – present · Université de Lorraine, Metz, France",
+  "f1.a": "Machine learning (SVM, Naive Bayes), deep learning (CNN), PCA, clustering (DBSCAN), advanced data mining, optimization.",
+  "f2.t": "Engineering degree in Computer Science",
+  "f2.meta": "Sep 2021 – Jul 2024 · ENSA Marrakech, Morocco",
+  "h.skills": "Skills",
+  "s1": "Data & BI",
+  "s.pbi": "Power BI (basics)",
+  "s.eval": "Model evaluation",
+  "s4": "Big Data & tools",
+  "s.pca": "PCA",
+  "l1": "<strong>Arabic</strong> · native",
+  "l2": "<strong>French</strong> · fluent (C1)",
+  "l3": "<strong>English</strong> · upper intermediate (B2)",
+  "c.text": "I am looking for a 6-month internship starting April 2027 as a Data Analyst, BI or Data Science intern, in Paris, Metz, Lyon, Toulouse or Luxembourg. Feel free to get in touch.",
+  "c.cv": "CV (PDF)",
+  "c.mail": "Email me"
+};
+  var META = {
+    fr: { title: document.title, desc: document.querySelector('meta[name="description"]').content },
+    en: { title: "Hafssa Hamidi · Data Analyst / Data Scientist",
+          desc: "Portfolio of Hafssa Hamidi, computer engineer and Master's student in Business Intelligence. Looking for a 6-month Data / BI / ML internship starting April 2027." }
+  };
+  var nodes = document.querySelectorAll('[data-i18n]');
+  var FR = {};
+  nodes.forEach(function (n) { FR[n.getAttribute('data-i18n')] = n.innerHTML; });
+  function setLang(lang) {
+    var dict = lang === 'en' ? EN : FR;
+    nodes.forEach(function (n) { var k = n.getAttribute('data-i18n'); if (dict[k] !== undefined) n.innerHTML = dict[k]; });
+    document.querySelectorAll('a[href^="CV_Hafssa_Hamidi"]').forEach(function (a) {
+      a.setAttribute('href', lang === 'en' ? 'CV_Hafssa_Hamidi_EN.pdf' : 'CV_Hafssa_Hamidi.pdf');
+    });
+    document.documentElement.lang = lang;
+    document.title = META[lang].title;
+    document.querySelector('meta[name="description"]').content = META[lang].desc;
+    document.querySelectorAll('.lang-switch button').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+    });
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+  document.querySelectorAll('.lang-switch button').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+  });
+  var param = new URLSearchParams(location.search).get('lang');
+  var saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
+  setLang(param === 'en' || param === 'fr' ? param : (saved || 'fr'));
+})();
+</script>
 </body>
 </html>
