@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hafssa Hamidi · Data Analyst / Data Scientist</title>
+<meta name="description" content="Portfolio de Hafssa Hamidi, ingénieure en informatique et étudiante en Master 2 Business Intelligence. Recherche un stage Data / BI / ML de 6 mois à partir d'avril 2027.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #f6f8fb;
+    --text: #1d2433;
+    --muted: #5b6475;
+    --accent: #2f5bd3;
+    --accent-soft: #e8eefc;
+    --border: #e3e7ee;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  nav .brand { font-weight: 700; color: var(--text); }
+  nav ul { list-style: none; display: flex; gap: 20px; margin: 0; padding: 0; }
+  nav ul a { color: var(--muted); font-size: 0.95rem; }
+  nav ul a:hover { color: var(--accent); text-decoration: none; }
+
+  header.hero { padding: 88px 0 72px; background: linear-gradient(180deg, var(--accent-soft), var(--bg)); }
+  .badge {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    background: #fff; border: 1px solid var(--border);
+    font-size: 0.9rem; color: var(--accent); font-weight: 600;
+  }
+  .hero h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin: 18px 0 8px; line-height: 1.15; }
+  .hero .role { font-size: 1.25rem; color: var(--muted); margin: 0 0 22px; }
+  .hero p.lead { max-width: 680px; font-size: 1.05rem; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .btn {
+    display: inline-block; padding: 11px 20px; border-radius: 8px; font-weight: 600;
+    border: 1px solid var(--accent);
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.secondary { background: #fff; color: var(--accent); }
+  .btn:hover { text-decoration: none; opacity: 0.9; }
+
+  section { padding: 64px 0; }
+  section.alt { background: var(--bg-alt); }
+  h2 { font-size: 1.7rem; margin: 0 0 28px; }
+  h2::after { content: ""; display: block; width: 48px; height: 3px; background: var(--accent); margin-top: 10px; border-radius: 2px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+  .card {
+    background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 22px; display: flex; flex-direction: column;
+  }
+  .card h3 { margin: 0 0 6px; font-size: 1.08rem; }
+  .card .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; }
+  .card p { margin: 0 0 14px; color: var(--text); font-size: 0.97rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+  .tag { font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+
+  .timeline { border-left: 2px solid var(--border); padding-left: 24px; }
+  .item { position: relative; margin-bottom: 34px; }
+  .item::before {
+    content: ""; position: absolute; left: -31px; top: 6px;
+    width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 2px solid #fff;
+  }
+  .item h3 { margin: 0; font-size: 1.08rem; }
+  .item .meta { color: var(--muted); font-size: 0.9rem; margin: 2px 0 8px; }
+  .item ul { margin: 0; padding-left: 18px; }
+  .item li { margin-bottom: 4px; }
+
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .skills .card h3 { margin-bottom: 12px; }
+
+  .langs { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+  .langs span { background: #fff; border: 1px solid var(--border); padding: 8px 14px; border-radius: 8px; font-size: 0.95rem; }
+
+  .contact { text-align: center; }
+  .contact p { color: var(--muted); max-width: 560px; margin: 0 auto 24px; }
+  .contact .btns { justify-content: center; }
+
+  footer { padding: 28px 0; text-align: center; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+
+  @media (max-width: 640px) {
+    nav ul { display: none; }
+    header.hero { padding: 56px 0 48px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">Hafssa Hamidi</a>
+    <ul>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#experience">Expérience</a></li>
+      <li><a href="#formation">Formation</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">Recherche un stage de 6 mois · à partir d'avril 2027</span>
+    <h1>Hafssa Hamidi</h1>
+    <p class="role">Data Analyst · Business Intelligence · Data Science</p>
+    <p class="lead">
+      Ingénieure en informatique (ENSA Marrakech) et étudiante en Master 2 Business Intelligence à l'Université de Lorraine (Metz).
+      Un an et demi d'expérience sur des données réelles d'entreprise (SQL Server) : nettoyage, fiabilisation, automatisation
+      et tableaux de bord. Formée au machine learning : classification, clustering, ACP et deep learning.
+    </p>
+    <div class="btns">
+      <a class="btn primary" href="CV_Hafssa_Hamidi.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/hafssa-hamidi-0a7593204" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn secondary" href="https://github.com/hafssa-hamidi" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section id="projets">
+  <div class="wrap">
+    <h2>Projets</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Analyse de sentiments de tweets</h3>
+        <div class="meta">2026 · Classification supervisée</div>
+        <p>Prétraitement et vectorisation du texte, entraînement et comparaison de plusieurs modèles de classification, puis sélection du plus performant selon les métriques d'évaluation.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">NLP</span></div>
+      </div>
+      <div class="card">
+        <h3>Analyse de la délinquance en France</h3>
+        <div class="meta">2026 · ACP & clustering</div>
+        <p>Réduction de dimension par ACP puis clustering des statistiques de délinquance par département (2002–2010) pour identifier des profils territoriaux.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">scikit-learn</span></div>
+      </div>
+      <div class="card">
+        <h3>Open Food Facts : fouille de données</h3>
+        <div class="meta">2026 · Segmentation & règles d'association</div>
+        <p>Segmentation non supervisée de 54 249 produits alimentaires français et extraction de règles d'association (Apriori).</p>
+        <div class="tags"><span class="tag">R</span><span class="tag">DuckDB</span><span class="tag">ggplot2</span></div>
+      </div>
+      <div class="card">
+        <h3>Analyse télécom en temps réel</h3>
+        <div class="meta">Projet ENSA · Data engineering</div>
+        <p>Conception d'un pipeline de traitement en temps réel des données clients d'un opérateur télécom.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Kafka</span><span class="tag">PySpark</span><span class="tag">MySQL</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="wrap">
+    <h2>Expérience professionnelle</h2>
+    <div class="timeline">
+      <div class="item">
+        <h3>Consultante SIRH · AGIRH</h3>
+        <div class="meta">Févr. 2025 – Août 2026 · Casablanca, Maroc</div>
+        <ul>
+          <li>Nettoyage, fiabilisation et migration des données salariés d'Excel vers SQL Server (~1 000 salariés pour le 1er client).</li>
+          <li>Procédures stockées et triggers SQL pour automatiser les traitements RH et paie.</li>
+          <li>Automatisation du reporting RH mensuel et conception de tableaux de bord d'aide à la décision.</li>
+          <li>Gestion de projets clients de bout en bout, du recueil des besoins à la formation des utilisateurs.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>Stage de fin d'études · KERTYS</h3>
+        <div class="meta">Févr. 2024 – Juil. 2024 · Casablanca, Maroc</div>
+        <ul>
+          <li>Migration des données documentaires de M-Files vers une base SQL Server pour améliorer les performances.</li>
+          <li>Circuit de signature électronique intégrant M-Files et DocuSign via des API REST.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="formation">
+  <div class="wrap">
+    <h2>Formation</h2>
+    <div class="timeline">
+      <div class="item">
+        <h3>Master 2 Informatique · Business Intelligence (IDÉAL)</h3>
+        <div class="meta">Sept. 2026 – en cours · Université de Lorraine, Metz</div>
+        <ul>
+          <li>Apprentissage automatique (SVM, Naive Bayes), deep learning (CNN), ACP, clustering (DBSCAN), fouille de données avancée, optimisation.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>Diplôme d'ingénieur en informatique</h3>
+        <div class="meta">Sept. 2021 – Juil. 2024 · ENSA Marrakech, Maroc</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competences" class="alt">
+  <div class="wrap">
+    <h2>Compétences</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Données & BI</h3>
+        <div class="tags"><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">DuckDB</span><span class="tag">Excel</span><span class="tag">Power BI (notions)</span></div>
+      </div>
+      <div class="card">
+        <h3>Python & R</h3>
+        <div class="tags"><span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">scikit-learn</span><span class="tag">matplotlib</span><span class="tag">R / ggplot2</span></div>
+      </div>
+      <div class="card">
+        <h3>Machine Learning</h3>
+        <div class="tags"><span class="tag">SVM</span><span class="tag">Naive Bayes</span><span class="tag">DBSCAN</span><span class="tag">ACP</span><span class="tag">Apriori</span><span class="tag">CNN</span><span class="tag">Évaluation de modèles</span></div>
+      </div>
+      <div class="card">
+        <h3>Big Data & outils</h3>
+        <div class="tags"><span class="tag">PySpark</span><span class="tag">Kafka</span><span class="tag">Git</span><span class="tag">API REST</span></div>
+      </div>
+    </div>
+    <div class="langs">
+      <span><strong>Arabe</strong> · langue maternelle</span>
+      <span><strong>Français</strong> · courant (C1)</span>
+      <span><strong>Anglais</strong> · B2</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 style="display:inline-block">Contact</h2>
+    <p>Je recherche un stage de 6 mois à partir d'avril 2027 en Data Analyst, BI ou Data Science, à Paris, Metz, Lyon, Toulouse ou Luxembourg. N'hésitez pas à me contacter.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:h.hafssa0509@gmail.com">M'écrire</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/hafssa-hamidi-0a7593204" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn secondary" href="CV_Hafssa_Hamidi.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Hafssa Hamidi · Metz, France</footer>
+
+</body>
+</html>
